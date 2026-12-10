@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Front-End Developer &amp; Web Design Services | AyshTech Solutions</title>
+  <link rel="canonical" href="https://ayshtechsolutions.site/" />
+  <meta name="description"
+    content="Explore responsive web design, landing page development and website redesign with AyshTech Solutions, a front-end developer for clients in Pakistan and worldwide." />
+  <meta name="author" content="AyshTech Solutions" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#050811" />
+  <meta property="og:title" content="Responsive Web Design &amp; Development | AyshTech Solutions" />
+  <meta property="og:description"
+    content="Explore front-end projects and HTML, CSS and JavaScript development for businesses in Pakistan and around the world." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ayshtechsolutions.site/" />
+  <meta property="og:site_name" content="AyshTech Solutions" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:image" content="https://ayshtechsolutions.site/images/social/ayshtech-og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:alt" content="AyshTech Solutions — Responsive web design and development" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Responsive Web Design &amp; Development | AyshTech Solutions" />
+  <meta name="twitter:description"
+    content="Explore front-end projects and HTML, CSS and JavaScript development for businesses in Pakistan and around the world." />
+  <meta name="twitter:image" content="https://ayshtechsolutions.site/images/social/ayshtech-og-image.jpg" />
+  <meta name="twitter:image:alt" content="AyshTech Solutions — Responsive web design and development" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://ayshtechsolutions.site/#organization",
+      "name": "AyshTech Solutions",
+      "url": "https://ayshtechsolutions.site/",
+      "logo": "https://ayshtechsolutions.site/images/logo/ayshtech-logo.png",
+      "email": "ayshtech.dev@gmail.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ayshtechsolutions.site/#website",
+      "url": "https://ayshtechsolutions.site/",
+      "name": "AyshTech Solutions",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://ayshtechsolutions.site/#organization"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://ayshtechsolutions.site/#web-development",
+      "name": "Front-end web design and development",
+      "serviceType": [
+        "Responsive web design",
+        "Landing page development",
+        "Website redesign",
+        "HTML, CSS and JavaScript development"
+      ],
+      "provider": {
+        "@id": "https://ayshtechsolutions.site/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Pakistan"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png" />
+  <link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <noscript>
+    <style>
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+
+      #projectsStatus {
+        display: none;
+      }
+    </style>
+  </noscript>
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="AyshTech Solutions — Home">
+        <img src="images/logo/ayshtech-logo-360.webp"
+          srcset="images/logo/ayshtech-logo-360.webp 360w, images/logo/ayshtech-logo-720.webp 720w"
+          alt="AyshTech Solutions" sizes="(max-width: 768px) 116px, 140px" fetchpriority="high" class="nav-logo-img"
+          width="720" height="186" decoding="async" />
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#qualifications" class="nav-link">Qualifications</a></li>
+        <li><a href="#cv" class="nav-link">CV</a></li>
+        <li><a href="#find-me" class="nav-link">Find Me</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-controls="mobileMenu" aria-label="Toggle menu"
+        aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu" inert>
+      <ul class="mobile-nav-links">
+        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+        <li><a href="#qualifications" class="mobile-nav-link">Qualifications</a></li>
+        <li><a href="#cv" class="mobile-nav-link">CV</a></li>
+        <li><a href="#find-me" class="mobile-nav-link">Find Me Online</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main-content" tabindex="-1">
+    <!-- HOME / HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <picture>
+          <source media="(max-aspect-ratio: 4/5)" srcset="images/banner/hero-banner-portrait.webp" />
+          <img src="images/banner/hero-banner-1376.webp"
+            srcset="images/banner/hero-banner-896.webp 896w, images/banner/hero-banner-1376.webp 1376w"
+            sizes="(max-aspect-ratio: 1/1) 180vh, 100vw" width="1376" height="768" fetchpriority="high" alt=""
+            class="hero-banner-img" />
+        </picture>
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content reveal">
+        <p class="hero-greeting"> Hello To</p>
+        <h1 class="hero-title">
+          <span class="hero-name">AyshTech Solutions</span>
+        </h1>
+        <h2 class="hero-subtitle" aria-label="Front-end developer">
+          <span class="typed-text" id="typedText" aria-hidden="true"></span><span class="typed-cursor"
+            aria-hidden="true">|</span>
+        </h2>
+        <p class="hero-description">
+          I craft modern, responsive websites that turn ideas into polished digital experiences.
+          Specializing in clean HTML, CSS &amp; JavaScript built for performance and elegance.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary"><i aria-hidden="true" class="fas fa-code"></i> View My Work</a>
+          <a href="#contact" class="btn btn-outline"><i aria-hidden="true" class="fas fa-envelope"></i> Hire Me</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-number">10+</span><span class="stat-label">Projects Built</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-number">3+</span><span class="stat-label">Tech Stack</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-number">100%</span><span class="stat-label">Passion Driven</span></div>
+        </div>
+      </div>
+      <div class="hero-scroll-indicator">
+        <span>Scroll Down</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Get to Know Me</p>
+          <h2 class="section-title">About <span class="accent">Me</span></h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <div class="about-icon-box"><i aria-hidden="true" class="fas fa-user-code"></i></div>
+            <div class="about-text">
+              <h3>Who I Am</h3>
+              <p>
+                I am a professional <strong>Frontend & Web Developer</strong>
+                with a strong focus on modern design, clean code, and seamless
+                user experiences. I specialize in building visually engaging,
+                fully responsive websites using
+                <strong>HTML5, CSS3, and JavaScript</strong>, ensuring exceptional
+                performance across all devices.
+              </p>
+
+              <p>
+                I believe <strong>every pixel matters.</strong> My approach combines
+                creativity, functionality, and attention to detail to craft digital
+                experiences that are <strong>fast, accessible, intuitive,</strong>
+                and built to make a lasting impression.
+              </p>
+            </div>
+          </div>
+          <div class="about-info-grid">
+            <div class="info-card reveal">
+              <i aria-hidden="true" class="fas fa-map-marker-alt"></i>
+              <div><span class="info-label">Location</span><span class="info-value">[Karachi, Pakistan]</span></div>
+            </div>
+            <div class="info-card reveal">
+              <i aria-hidden="true" class="fas fa-envelope"></i>
+              <div><span class="info-label">Email</span><span class="info-value">ayshtech.dev@gmail.com</span></div>
+            </div>
+            <div class="info-card reveal">
+              <i aria-hidden="true" class="fas fa-briefcase"></i>
+              <div><span class="info-label">Availability</span><span class="info-value available">Open to Work</span>
+              </div>
+            </div>
+            <div class="info-card reveal">
+              <i aria-hidden="true" class="fas fa-graduation-cap"></i>
+              <div><span class="info-label">Focus</span><span class="info-value">Frontend Development</span></div>
+            </div>
+            <div class="about-values reveal">
+              <div class="value-item"><i aria-hidden="true" class="fas fa-check-circle"></i><span>Clean &amp; Semantic
+                  Code</span></div>
+              <div class="value-item"><i aria-hidden="true" class="fas fa-check-circle"></i><span>Mobile-First
+                  Design</span></div>
+              <div class="value-item"><i aria-hidden="true" class="fas fa-check-circle"></i><span>Performance
+                  Focused</span></div>
+              <div class="value-item"><i aria-hidden="true" class="fas fa-check-circle"></i><span>Continuous
+                  Learner</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">What I Work With</p>
+          <h2 class="section-title">My <span class="accent">Skills</span></h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-icon html5"><i aria-hidden="true" class="fab fa-html5"></i></div>
+            <h3 class="skill-name">HTML5</h3>
+            <p class="skill-desc">Semantic, accessible markup. Structuring web pages with modern HTML5 elements, forms,
+              and best practices for SEO and accessibility.</p>
+            <div class="skill-tags"><span>Semantic
+                HTML</span><span>Forms</span><span>SEO</span><span>Accessibility</span>
+            </div>
+            <div class="skill-level">
+              <div class="level-bar">
+                <div class="level-fill" data-level="75" style="width:0%"></div>
+              </div>
+              <span class="level-label">Intermediate</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon css3"><i aria-hidden="true" class="fab fa-css3-alt"></i></div>
+            <h3 class="skill-name">CSS3</h3>
+            <p class="skill-desc">Modern styling with Flexbox, Grid, custom properties, animations, and responsive
+              design.
+              Creating beautiful, polished UIs from scratch.</p>
+            <div class="skill-tags"><span>Flexbox</span><span>Grid</span><span>Animations</span><span>Responsive</span>
+            </div>
+            <div class="skill-level">
+              <div class="level-bar">
+                <div class="level-fill" data-level="70" style="width:0%"></div>
+              </div>
+              <span class="level-label">Intermediate</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon js"><i aria-hidden="true" class="fab fa-js-square"></i></div>
+            <h3 class="skill-name">JavaScript</h3>
+            <p class="skill-desc">Vanilla JavaScript for interactivity, DOM manipulation, event handling, fetch API, and
+              building dynamic, engaging user experiences.</p>
+            <div class="skill-tags"><span>DOM</span><span>Events</span><span>Fetch API</span><span>ES6+</span></div>
+            <div class="skill-level">
+              <div class="level-bar">
+                <div class="level-fill" data-level="60" style="width:0%"></div>
+              </div>
+              <span class="level-label">Beginner-Mid</span>
+            </div>
+          </div>
+        </div>
+        <div class="tools-section reveal">
+          <h3 class="tools-title">Also Familiar With</h3>
+          <div class="tools-list">
+            <div class="tool-badge"><i aria-hidden="true" class="fab fa-git-alt"></i> Git</div>
+            <div class="tool-badge"><i aria-hidden="true" class="fab fa-github"></i> GitHub</div>
+            <div class="tool-badge"><i aria-hidden="true" class="fas fa-terminal"></i> VS Code</div>
+            <div class="tool-badge"><i aria-hidden="true" class="fas fa-mobile-alt"></i> Responsive Design</div>
+            <div class="tool-badge"><i aria-hidden="true" class="fas fa-search"></i> Basic SEO</div>
+            <div class="tool-badge"><i aria-hidden="true" class="fas fa-pencil-ruler"></i> Figma (Basic)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">What I have Built</p>
+          <h2 class="section-title">My <span class="accent">Projects</span></h2>
+          <div class="section-line"></div>
+        </div>
+        <p id="projectsStatus" role="status">Loading projects…</p>
+        <noscript>Enable JavaScript to view the project catalogue.</noscript>
+        <div class="projects-grid" id="projectGrid" aria-busy="true"></div>
+        <template id="projectCard">
+          <div class="project-card reveal">
+            <div class="project-image">
+              <img class="project-img-placeholder" alt="" loading="lazy" decoding="async" />
+              <div class="project-overlay">
+                <div class="project-links-overlay">
+                  <a data-project-link="liveDemo" class="overlay-btn" target="_blank" rel="noopener noreferrer"><i
+                      aria-hidden="true" class="fas fa-external-link-alt"></i>
+                    Live Demo</a>
+                  <a data-project-link="github" class="overlay-btn" target="_blank" rel="noopener noreferrer"><i
+                      aria-hidden="true" class="fab fa-github"></i> GitHub</a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags"></div>
+              <h3 class="project-title"></h3>
+              <p class="project-desc"></p>
+              <div class="project-footer">
+                <a data-project-link="liveDemo" class="btn btn-sm btn-primary" target="_blank"
+                  rel="noopener noreferrer"><i aria-hidden="true" class="fas fa-eye"></i> Live
+                  Demo</a>
+                <a data-project-link="github" class="btn btn-sm btn-outline" target="_blank"
+                  rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-github"></i>
+                  GitHub</a>
+              </div>
+            </div>
+          </div>
+        </template>
+      </div>
+    </section>
+
+    <!-- QUALIFICATIONS SECTION -->
+    <section class="section qualifications" id="qualifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">My Journey</p>
+          <h2 class="section-title">Qualifications &amp; <span class="accent">Experience</span></h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="timeline-container">
+
+          <div class="timeline-item left reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-icon"><i aria-hidden="true" class="fas fa-graduation-cap"></i></div>
+              <div class="timeline-body">
+                <span class="timeline-date">2022 - Present</span>
+                <h3 class="timeline-title">Self-Taught Web Development</h3>
+                <span class="timeline-org">Online Platforms &amp; Practice</span>
+                <p class="timeline-desc">Completed structured learning paths covering HTML5, CSS3 and JavaScript through
+                  platforms including freeCodeCamp, The Odin Project, and YouTube tutorials. Built multiple projects to
+                  cement practical skills.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item right reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-icon"><i aria-hidden="true" class="fas fa-certificate"></i></div>
+              <div class="timeline-body">
+                <span class="timeline-date">2023</span>
+                <h3 class="timeline-title">Responsive Web Design Certificate</h3>
+                <span class="timeline-org">Aptech</span>
+                <p class="timeline-desc">Earned certification covering HTML, CSS, flexbox, grid, responsive design
+                  principles and CSS animations. Completed 300+ hours of curriculum.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item left reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-icon"><i aria-hidden="true" class="fas fa-code"></i></div>
+              <div class="timeline-body">
+                <span class="timeline-date">2024</span>
+                <h3 class="timeline-title">JavaScript Algorithms &amp; Data Structures</h3>
+                <span class="timeline-org">Aptech</span>
+                <p class="timeline-desc">Strengthened JavaScript fundamentals, ES6+ features, and algorithmic thinking.
+                  Built interactive web apps with DOM manipulation and API integration.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item right reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-icon"><i aria-hidden="true" class="fas fa-laptop-code"></i></div>
+              <div class="timeline-body">
+                <span class="timeline-date">2024 - Present</span>
+                <h3 class="timeline-title">[Software Engineering Undergraduate]</h3>
+                <span class="timeline-org">[Karachi University]</span>
+                <p class="timeline-desc">
+                  Pursuing a Bachelor's degree in Software Engineering while gaining
+                  practical experience through real-world projects, strengthening
+                  technical expertise, and continuously expanding my skills in
+                  modern web development.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CV SECTION -->
+    <section class="section cv-section" id="cv">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Download &amp; Learn More</p>
+          <h2 class="section-title">My <span class="accent">CV</span></h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="cv-card reveal">
+          <div class="cv-content">
+            <div class="cv-icon-box"><i aria-hidden="true" class="fas fa-file-pdf"></i></div>
+            <div class="cv-text">
+              <h3>Curriculum Vitae</h3>
+              <p>Get a full overview of my skills, education, certifications, and projects. My CV is kept up-to-date
+                with
+                my latest work and achievements.</p>
+              <ul class="cv-highlights">
+                <li><i aria-hidden="true" class="fas fa-check"></i> Skills &amp; Tech Stack</li>
+                <li><i aria-hidden="true" class="fas fa-check"></i> Projects &amp; Portfolio</li>
+                <li><i aria-hidden="true" class="fas fa-check"></i> Education &amp; Certifications</li>
+                <li><i aria-hidden="true" class="fas fa-check"></i> Contact Information</li>
+              </ul>
+            </div>
+          </div>
+          <div class="cv-action">
+            <a href="cv/Hamza%20Cv.pdf" class="btn btn-primary btn-large" target="_blank" rel="noopener"><i
+                aria-hidden="true" class="fas fa-eye"></i> View My CV</a>
+            <a href="cv/Hamza%20Cv.pdf" class="btn btn-outline btn-large" download><i aria-hidden="true"
+                class="fas fa-download"></i> Download CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FIND ME ONLINE SECTION -->
+    <section class="section find-me" id="find-me">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Let us Connect</p>
+          <h2 class="section-title">Find Me <span class="accent">Online</span></h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="social-grid">
+          <a href="https://github.com/h4mzxaa" class="social-card github reveal" target="_blank" rel="noopener">
+            <div class="social-icon"><i aria-hidden="true" class="fab fa-github"></i></div>
+            <div class="social-info">
+              <h3>GitHub</h3>
+              <p>Explore my repositories and open-source contributions.</p>
+              <span class="social-handle">@h4mzxaa</span>
+            </div>
+            <div class="social-arrow"><i aria-hidden="true" class="fas fa-arrow-right"></i></div>
+          </a>
+          <a href="https://www.linkedin.com/in/muhammad-hamza-a60164455/" class="social-card linkedin reveal"
+            target="_blank" rel="noopener">
+            <div class="social-icon"><i aria-hidden="true" class="fab fa-linkedin-in"></i></div>
+            <div class="social-info">
+              <h3>LinkedIn</h3>
+              <p>Connect professionally and view my work history.</p>
+              <span class="social-handle">Follow Us On Linkedin</span>
+            </div>
+            <div class="social-arrow"><i aria-hidden="true" class="fas fa-arrow-right"></i></div>
+          </a>
+          <!-- Add the verified Facebook profile URL as href on the card below. -->
+          <a href="https://www.facebook.com/share/1NHdV2qn7o/" class="social-card facebook reveal" target="_blank"
+            rel="noopener noreferrer">
+            <div class="social-icon"><i aria-hidden="true" class="fab fa-facebook-f"></i></div>
+            <div class="social-info">
+              <h3>Facebook</h3>
+              <p>Follow my portfolio updates on Facebook.</p>
+              <span class="social-handle">Follow Us On Facebook</span>
+            </div>
+            <div class="social-arrow"><i aria-hidden="true" class="fas fa-arrow-right"></i></div>
+          </a>
+          <!-- Add the verified Instagram profile URL as href on the card below. -->
+          <a href="https://www.instagram.com/aysh_tech/" class="social-card instagram reveal" target="_blank"
+            rel="noopener noreferrer">
+            <div class="social-icon"><i aria-hidden="true" class="fab fa-instagram"></i></div>
+            <div class="social-info">
+              <h3>Instagram</h3>
+              <p>See my latest designs on Instagram.</p>
+              <span class="social-handle">Follow Us On Instagram</span>
+            </div>
+            <div class="social-arrow"><i aria-hidden="true" class="fas fa-arrow-right"></i></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Get In Touch</p>
+          <h2 class="section-title">Contact <span class="accent">Me</span></h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="contact-wrapper">
+          <div class="contact-info reveal">
+            <h3>Let us Work Together</h3>
+            <p>Have a project in mind? Need a professional website? I would love to hear from you. Drop me a message and
+              I
+              will get back to you within 24 hours.</p>
+            <div class="contact-details">
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon"><i aria-hidden="true" class="fas fa-envelope"></i></div>
+                <div><span class="detail-label">Email</span><a class="detail-value"
+                    href="mailto:ayshtech.dev@gmail.com">ayshtech.dev@gmail.com</a></div>
+              </div>
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon"><i aria-hidden="true" class="fas fa-map-marker-alt"></i></div>
+                <div><span class="detail-label">Location</span><span class="detail-value">[Karachi, Pakistan]</span>
+                </div>
+              </div>
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon"><i aria-hidden="true" class="fas fa-clock"></i></div>
+                <div><span class="detail-label">Response Time</span><span class="detail-value">Within 24 hours</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form reveal" id="contactForm" method="post" novalidate>
+            <input type="hidden" name="access_key" value="c1d1c8a8-c73a-4021-a2cd-a76caa97e197">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <div class="input-wrapper">
+                <i aria-hidden="true" class="fas fa-user"></i>
+                <input type="text" id="name" name="name" autocomplete="name" aria-describedby="nameError"
+                  placeholder="Your full name" required />
+              </div>
+              <span class="form-error" id="nameError">Please enter your name.</span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <div class="input-wrapper">
+                <i aria-hidden="true" class="fas fa-envelope"></i>
+                <input type="email" id="email" name="email" autocomplete="email" aria-describedby="emailError"
+                  placeholder="your@email.com" required />
+              </div>
+              <span class="form-error" id="emailError">Please enter a valid email.</span>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <div class="input-wrapper">
+                <i aria-hidden="true" class="fas fa-tag"></i>
+                <input type="text" id="subject" name="subject" aria-describedby="subjectError"
+                  placeholder="Project inquiry / Collaboration..." required />
+              </div>
+              <span class="form-error" id="subjectError">Please enter a subject.</span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <div class="input-wrapper textarea-wrapper">
+                <i aria-hidden="true" class="fas fa-comment-dots"></i>
+                <textarea id="message" name="message" aria-describedby="messageError"
+                  placeholder="Tell me about your project..." rows="5" required></textarea>
+              </div>
+              <span class="form-error" id="messageError">Please enter a message.</span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i aria-hidden="true" class="fas fa-paper-plane"></i> Send Message
+              <span class="btn-loader" id="btnLoader"></span>
+            </button>
+            <div class="form-success" id="formSuccess" role="status">
+              <i aria-hidden="true" class="fas fa-check-circle"></i>
+              <span>Message sent! I will get back to you soon.</span>
+            </div>
+            <p class="send-error" id="sendError" role="alert" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <img src="images/logo/ayshtech-logo-360.webp"
+          srcset="images/logo/ayshtech-logo-360.webp 360w, images/logo/ayshtech-logo-720.webp 720w"
+          alt="AyshTech Solutions" sizes="200px" class="footer-logo-img" width="720" height="186" loading="lazy"
+          decoding="async" />
+      </div>
+      <p class="footer-tagline">Building the web, one pixel at a time.</p>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/in/muhammad-hamza-a60164455/" class="footer-icon linkedin" target="_blank"
+          rel="noopener" aria-label="LinkedIn"><i aria-hidden="true" class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.instagram.com/aysh_tech/" class="footer-icon instagram" target="_blank" rel="noopener"
+          aria-label="Instagram"><i aria-hidden="true" class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/share/1NHdV2qn7o/" class="footer-icon facebook" target="_blank" rel="noopener"
+          aria-label="Facebook"><i aria-hidden="true" class="fab fa-facebook-f"></i></a>
+        <a href="https://wa.me/923373745639" class="footer-icon whatsapp" target="_blank" rel="noopener"
+          aria-label="WhatsApp"><i aria-hidden="true" class="fab fa-whatsapp"></i></a>
+      </div>
+      <div class="footer-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear"></span> <strong>AyshTech</strong>. All rights reserved.</p>
+        <p class="footer-credit">Crafted with using HTML, CSS &amp; JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" inert aria-label="Back to top"><i aria-hidden="true"
+      class="fas fa-chevron-up"></i></button>
+  <script src="js/script.js"></script>
+</body>
+
+</html>

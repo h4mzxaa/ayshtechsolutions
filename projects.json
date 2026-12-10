@@ -1,0 +1,86 @@
+{
+  "projects": [
+    {
+      "id": "health-care",
+      "name": "Health Care",
+      "description": "A modern healthcare website designed to provide a seamless user experience, featuring a clean professional layout, intuitive navigation, and accessible medical information.",
+      "image": "images/projects/health-care-1440.webp",
+      "github": "https://github.com/h4mzxaa/Health_Care",
+      "liveDemo": "https://h4mzxaa.github.io/Health_Care/",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "width": 1440,
+      "height": 683,
+      "smallImage": "images/projects/health-care-720.webp",
+      "alt": "Health Care homepage with a doctor portrait and an appointment button"
+    },
+    {
+      "id": "aurelia-hair-atelier",
+      "name": "Aurelia Hair Atelier",
+      "description": "A premium hair salon website featuring an elegant design, modern aesthetics, and a seamless experience to showcase hairstyling services and salon expertise.",
+      "image": "images/projects/aurelia-hair-atelier-1440.webp",
+      "github": "https://github.com/h4mzxaa/AURELIA-HAIR-ATELIER",
+      "liveDemo": "https://h4mzxaa.github.io/AURELIA-HAIR-ATELIER/",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "width": 1440,
+      "height": 696,
+      "smallImage": "images/projects/aurelia-hair-atelier-720.webp",
+      "alt": "Aurelia Hair Atelier salon homepage with a stylist and a booking link"
+    },
+    {
+      "id": "oceangate",
+      "name": "OceanGate",
+      "description": "A sleek, fully responsive e-commerce landing page featuring product cards, animated hero section, dynamic cart UI, and smooth CSS transitions. Built with pure HTML, CSS & JavaScript.",
+      "image": "images/projects/oceangate-1440.webp",
+      "github": "https://github.com/h4mzxaa/OceanGate-Website",
+      "liveDemo": "https://oceangate-eproject.netlify.app/",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "width": 1440,
+      "height": 685,
+      "smallImage": "images/projects/oceangate-720.webp",
+      "alt": "OceanGate electronics store homepage featuring an optical disc"
+    },
+    {
+      "id": "nexora-properties",
+      "name": "Nexora Properties",
+      "description": "A modern luxury real estate website designed to showcase premium properties with an elegant UI, smooth animations, and a seamless browsing experience.",
+      "image": "images/projects/nexora-properties-1440.webp",
+      "github": "https://github.com/h4mzxaa/nexora-properties-portfolio",
+      "liveDemo": "https://nexora-properties.netlify.app/",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "API"
+      ],
+      "width": 1440,
+      "height": 687,
+      "smallImage": "images/projects/nexora-properties-720.webp",
+      "alt": "Nexora Properties homepage featuring a contemporary house"
+    }
+  ],
+  "exampleProject": {
+    "id": "your-project",
+    "name": "Your Project",
+    "description": "Describe what the project does.",
+    "image": "images/projects/your-project.png",
+    "github": "https://github.com/YOUR_USERNAME/YOUR_REPOSITORY",
+    "liveDemo": "https://example.com/",
+    "technologies": [
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+    ]
+  }
+}
